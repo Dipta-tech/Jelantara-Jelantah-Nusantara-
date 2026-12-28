@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/logo/mendatar-latar-gelap.png">
+  <img src="docs/logo/mendatar-latar-terang.png" alt="Logo Jelantara" width="420">
+</picture>
+
 # Jelantara — PWA Prototype
 
 Prototipe frontend untuk hackathon. Dibangun dengan Svelte, TypeScript, Vite, dan PWA.
@@ -11,6 +16,17 @@ Prototipe frontend untuk hackathon. Dibangun dengan Svelte, TypeScript, Vite, da
 Mitra dan pengumpul masuk lewat ikon orang di pojok kanan atas. Untuk demo, buka situs di tiga tab; perubahan di satu tab langsung muncul di tab lain.
 
 Pilahan minyak: **bersih (A)** ke industri biodiesel dan bioavtur, **kotor (B)** ke pengolah sabun dan lilin, **ditolak (C)** bila bercampur air, oli, atau sampah. Ini penyaringan awal dari tampilan luar, bukan uji laboratorium.
+
+## Tampilan
+Tangkapan layar memakai data contoh. Gambar lengkap ada di `docs/screenshot`, logo di `docs/logo`.
+
+| Warga mencari mitra | Mitra memindai | Laporan untuk warga | Laporan ke pengumpul |
+|---|---|---|---|
+| <img src="docs/screenshot/02-warga-mitra-terdekat.png" alt="Peta mitra terdekat" width="190"> | <img src="docs/screenshot/04-mitra-scan-minyak-bersih.png" alt="Scan minyak bersih" width="190"> | <img src="docs/screenshot/07-mitra-laporan-warga.png" alt="Laporan dan voucher warga" width="190"> | <img src="docs/screenshot/08-mitra-laporan-ke-pengumpul.png" alt="Laporan mitra ke pengumpul" width="190"> |
+
+| Rute jemput pengumpul | Batch berkode |
+|---|---|
+| <img src="docs/screenshot/12-pengumpul-rute-berjalan.png" alt="Rute jemput di peta" width="400"> | <img src="docs/screenshot/13-pengumpul-batch.png" alt="Daftar batch" width="400"> |
 
 ## Fitur scan
 Scan **belum memakai model AI**. `src/scan.ts` hanya membaca warna rata-rata di dalam bingkai foto, jadi hasilnya dipengaruhi cahaya dan kamera. Petugas tetap yang memutuskan.
@@ -72,6 +88,7 @@ PWA perlu dibuka melalui HTTPS atau localhost. Ikon PWA disiapkan oleh plugin sa
 ```text
 titik-jelantah/
 ├── .github/workflows/deploy.yml
+├── docs/                                  # logo dan tangkapan layar
 ├── public/
 │   └── favicon.svg
 ├── src/
